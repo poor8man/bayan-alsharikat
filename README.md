@@ -1,6 +1,6 @@
 <div dir="rtl" align="right">
 
-# PMIS — نظام بيان الشركات
+# بيان الشركات — سجل شركات المقاولات
 
 برنامج لإدارة وبيان شركات المقاولات: سجل مركزي لكل شركة مع شعبتها وتخصصها، وحالة تعاملها مع بوابة الحكومة، ومستنداتها وتواريخ انتهائها، ومرفقاتها ومراسلاتها، مع تقارير ولوحة معلومات وصلاحيات مستخدمين ونسخ احتياطي تلقائي.
 
@@ -10,10 +10,10 @@
 
 النسخة التجريبية جاهزة للتحميل والتشغيل في دقيقتين:
 
-**[تحميل النسخة التجريبية (Windows)](../../releases/latest/download/PMIS-v25-windows.zip)**
+**[تحميل النسخة التجريبية (Windows)](../../releases/latest/download/Bayan-Public-v26.zip)**
 
-1. نزّل الملف وفك ضغطه كله في مجلد زي `C:\PMIS`.
-2. دوس دبل كليك على `PMIS.exe`.
+1. نزّل الملف وفك ضغطه كله في مجلد زي `C:\بيان الشركات`.
+2. دوس دبل كليك على `بيان الشركات.exe`.
 3. أول مرة هيطلب مكان قاعدة البيانات واسم مستخدم وكلمة سر للمدير، وبعدها البرنامج بيفتح لوحده في المتصفح.
 
 **حدود النسخة التجريبية:** أقصى **١٠ شركات**، والطباعة عليها **علامة مائية**. باقي المميزات كلها متاحة للتجربة.
@@ -85,7 +85,7 @@
 - نسخة يدوية بزرار واحد، ونسخة فورية أول ما البرنامج يفتح لو نسخة اليوم مش موجودة.
 
 ### الوصول من جهاز تاني
-- جهاز واحد بيشغّل السيرفر (`PMIS-Server.exe`)، والباقي بيفتحوا نفس البرنامج من المتصفح على الشبكة المحلية.
+- جهاز واحد بيشغّل السيرفر (`بيان الشركات - سيرفر.exe`)، والباقي بيفتحوا نفس البرنامج من المتصفح على الشبكة المحلية.
 - نفس البيانات ونفس الصلاحيات، من غير أي تنصيب على الأجهزة التانية.
 - البرنامج بيوريك العنوان الجاهز وأمر فتح البورت في الفايروول.
 
@@ -99,12 +99,12 @@
 ## خطوات التنصيب
 
 1. نزّل ملف النسخة من صفحة [Releases](../../releases).
-2. فك الضغط كله في مجلد زي `C:\PMIS` (مهم: فك الضغط كله — البرنامج محتاج مجلد `app` ومجلد `runtime`).
-3. دوس دبل كليك على `PMIS.exe`.
+2. فك الضغط كله في مجلد زي `C:\بيان الشركات` (مهم: فك الضغط كله — البرنامج محتاج مجلد `app` ومجلد `runtime`).
+3. دوس دبل كليك على `بيان الشركات.exe`.
 4. أول تشغيل: اختار مكان قاعدة البيانات، واكتب اسم مستخدم وكلمة سر للمدير.
-5. بعد كده كل مرة: دبل كليك على `PMIS.exe` ويفتح المتصفح لوحده.
+5. بعد كده كل مرة: دبل كليك على `بيان الشركات.exe` ويفتح المتصفح لوحده.
 
-- للتشغيل على جهازين: شغّل `PMIS-Server.exe` على جهاز واحد، والباقي يفتح العنوان اللي بيظهر في الإعدادات.
+- للتشغيل على جهازين: شغّل `بيان الشركات - سيرفر.exe` على جهاز واحد، والباقي يفتح العنوان اللي بيظهر في الإعدادات.
 - دليل تشغيل كامل مرفق جوه ملف النسخة.
 
 ## التفعيل
@@ -128,8 +128,8 @@
 
 ---
 
-**PMIS** is an Arabic-first companies registry for government contracting departments and contractors. It keeps a register of companies with their sector (شعبة) and specialty, government-portal status, commercial-register and tax-card expiry tracking with warnings, attachments, a correspondence log, per-user permissions, reports with printing and QR codes, Excel import/export, a dashboard, automatic daily backups, and LAN access from a second PC. Windows build with the runtime bundled: no installation, no internet needed.
+**بيان الشركات (Bayan)** is an Arabic-first companies registry for government contracting departments and contractors. It keeps a register of companies with their sector (شعبة) and specialty, government-portal status, commercial-register and tax-card expiry tracking with warnings, attachments, a correspondence log, per-user permissions, reports with printing and QR codes, Excel import/export, a dashboard, automatic daily backups, and LAN access from a second PC. Windows build with the runtime bundled: no installation, no internet needed.
 
-**Try it:** download the trial build from [Releases](../../releases/latest/download/PMIS-v25-windows.zip), unzip it, and run `PMIS.exe`.
+**Try it:** download the trial build from [Releases](../../releases/latest/download/Bayan-Public-v26.zip), unzip it, and run `بيان الشركات.exe`.
 
 **Trial limits:** up to 10 companies, printed reports carry a trial watermark. Activation is a key generated for the client's machine. For a key or to buy: WhatsApp [+20 150 759 9554](https://wa.me/201507599554).
